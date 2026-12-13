@@ -2,6 +2,7 @@ import express from "express";
 import generateCode from '../utils/generateCode.js';
 import urlModel from "../models/url.model.js"; 
 
+//APIS
 const router = express.Router();
 
 // @post /api/urls
