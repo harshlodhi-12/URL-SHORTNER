@@ -5,7 +5,7 @@ import axios from 'axios'
 import { useEffect } from 'react'
 
 const SHORT_BASE = 'http://localhost:3000'
-
+//APP FE
 const CopyIcon = () => (
   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
     <rect x="9" y="9" width="12" height="12" rx="2" />
